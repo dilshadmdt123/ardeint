@@ -1,0 +1,113 @@
+.career-footer {
+  position: relative;
+  padding: 120px 0 70px;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Background Image Layer */
+.career-bg {
+  position: absolute;
+  inset: 0;
+  background: url("./Assets/Group-489-1-e1727763153201.png") center/cover no-repeat;
+  z-index: 1;
+}
+
+/* Dark Overlay */
+.career-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+}
+
+/* Content Layer */
+.career-container {
+  position: relative;
+  z-index: 2;
+  width: 85%;
+  margin: auto;
+}
+
+/* Top Row */
+.career-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.career-text h2 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.career-text p {
+  color: #aaa;
+  max-width: 520px;
+  line-height: 1.6;
+}
+
+.explore-btn {
+  background: #fff;
+  color: #000;
+  padding: 12px 28px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Dividers */
+.divider {
+  height: 1px;
+  background: rgba(255,255,255,0.2);
+  margin: 45px 0;
+}
+
+.social-center {
+  text-align: center;
+}
+
+.social-center img {
+  width: 28px;
+  opacity: 0.8;
+}
+
+/* Columns */
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 60px;
+}
+
+.col h4 {
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+.col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.col ul li {
+  margin-bottom: 10px;
+  color: #aaa;
+}
+
+/* Bottom */
+.footer-bottom {
+  margin-top: 70px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer-bottom p {
+  color: #888;
+}
+
+.bottom-line {
+  flex: 1;
+  height: 1px;
+  background: rgba(255,255,255,0.2);
+}

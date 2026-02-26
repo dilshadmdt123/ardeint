@@ -1,0 +1,168 @@
+.about-hero {
+  background: #000;
+  color: #fff;
+  padding: 140px 0;
+}
+
+.about-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+/* LEFT */
+.about-left {
+  flex: 1;
+}
+
+.about-label {
+  letter-spacing: 6px;
+  font-size: 14px;
+  color: #2f8cff;
+  margin-bottom: 30px;
+}
+
+.about-heading {
+  font-family: "Manrope", Sans-serif;
+    font-size: 36px;
+    font-weight: 200;
+    text-transform: uppercase;
+    line-height: 43px;
+    letter-spacing: 0.6px;
+}
+
+/* RIGHT */
+.about-right {
+  flex: 1;
+  max-width: 450px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-heading {
+    font-size: 38px;
+  }
+
+  .about-right {
+    max-width: 350px;
+  }
+}
+.about-banner {
+  width: 100%;
+  line-height: 0; /* removes extra spacing */
+}
+
+.about-banner img {
+  width: 100%;
+  padding: 32px;
+  height: auto;
+  display: block;
+}
+
+.about-next-section {
+  background-color: #000;
+  color: #fff;
+  padding: 100px 0;
+}
+
+.about-next-section .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* TOP ROW */
+.top-row {
+  display: flex;
+ 
+  
+  gap: 150px;
+  margin-bottom: 80px;
+}
+
+.left-heading {
+  width: 45%;
+}
+
+.left-heading h2 {
+  font-size: 66px;
+  font-weight: 700;
+  line-height: 1.1;
+     width: 480px; 
+}
+
+.right-text p {
+  font-size: 23px;
+  line-height: 1.8;
+  color: #aaa;
+  padding-left: 10px;
+   flex: 1;
+}
+
+/* BOTTOM ROW */
+.bottom-row {
+  display: flex;
+  gap: 60px;
+}
+
+.column {
+  flex: 1;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background-color: #333;
+  margin-bottom: 30px;
+}
+
+.column h3 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.column p {
+  font-size: 23px;
+  line-height: 1.8;
+  color: #aaa;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .top-row,
+  .bottom-row {
+    flex-direction: column;
+  }
+
+  .left-heading h2 {
+    font-size: 36px;
+  }
+}
+
+.parallax-section {
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.parallax-image {
+  position: absolute;
+  top: -20%;
+  left: 0;
+  width: 100%;
+  height: 140%;
+  background-image: url("../assets/images/out-bx3-.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  will-change: transform;
+}
